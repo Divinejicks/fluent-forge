@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Unlock Your English Potential",
+    "subtitle": "Affordable, personalized online English tutoring"
+  },
+  "services": {
+    "title": "Our Services",
+    "items": [
+      "Personalized online lessons",
+      "Flexible scheduling",
+      "Conversational practice",
+      "Exam preparation",
+      "One-on-one & small groups"
+    ]
+  },
+  "pricing": {
+    "title": "Affordable English Mastery",
+    "hourly": "$2.50 / 1400 FCFA per hour"
+  },
+  "contact": {
+    "title": "Get Started Today",
+    "submit": "Contact via WhatsApp"
+  }
+}

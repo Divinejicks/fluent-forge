@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Libérez votre potentiel en anglais",
+    "subtitle": "Cours d’anglais en ligne abordables et personnalisés"
+  },
+  "services": {
+    "title": "Nos Services",
+    "items": [
+      "Cours personnalisés en ligne",
+      "Horaires flexibles",
+      "Pratique conversationnelle",
+      "Préparation aux examens",
+      "Cours individuels et en petits groupes"
+    ]
+  },
+  "pricing": {
+    "title": "Maîtrise de l’anglais à prix abordable",
+    "hourly": "2,50 $ / 1400 FCFA par heure"
+  },
+  "contact": {
+    "title": "Commencez aujourd’hui",
+    "submit": "Contacter via WhatsApp"
+  }
+}

@@ -1,0 +1,26 @@
+@keyframes scrollLoop {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+  
+  .scroll-loop-wrapper {
+    display: flex;
+    width: max-content;
+    animation: scrollLoop 60s linear infinite;
+  }
+
+  @font-face {
+    font-family: 'bryant';
+    src: url('/fonts/bryant.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  * {
+    font-family: 'bryant', sans-serif;
+  }
+  
