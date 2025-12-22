@@ -1,40 +1,31 @@
 import { useEffect, useState } from "react";
-
-const testimonials = [
-  {
-    name: "Blanche",
-    text: "FluentForge completely changed the way I speak English. The lessons were simple, practical, and focused on real conversations. I gained confidence in just a few weeks.",
-  },
-  {
-    name: "Stephanei",
-    text: "I had tried learning English before, but this was different. The tutor was patient, supportive, and always adapted the lessons to my level. I finally feel comfortable speaking.",
-  },
-  {
-    name: "Ivy M.",
-    text: "What I loved most about FluentForge is the flexibility. I could learn at my own pace without pressure. The classes helped me improve my pronunciation and fluency.",
-  },
-];
+import { useTranslation } from "react-i18next";
 
 export default function TestimonialsSection() {
+  const { t } = useTranslation();
+  const testimonials = t("testimonials.items", {
+    returnObjects: true
+  }) as { name: string; text: string }[];
+
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setActiveIndex((prev) => (prev + 1) % testimonials.length);
+      setActiveIndex(prev => (prev + 1) % testimonials.length);
     }, 6000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [testimonials.length]);
 
   return (
     <section className="py-20 bg-muted">
       <div className="max-w-4xl mx-auto px-6 text-center">
         {/* Title */}
         <h2 className="text-3xl md:text-4xl font-bold text-dark mb-12">
-          What Our Students Say
+          {t("testimonials.title")}
         </h2>
 
-        {/* Testimonial */}
+        {/* Carousel */}
         <div className="relative min-h-[240px]">
           {testimonials.map((item, index) => (
             <div

@@ -17,14 +17,119 @@
       "Pratique conversationnelle",
       "Préparation aux examens",
       "Cours individuels et en petits groupes"
-    ]
+    ],
+    "customeDesc": "Des cours personnalisés conçus selon votre niveau, vos objectifs et votre rythme d’apprentissage afin de vous aider à progresser plus rapidement.",
+    "learnDesc": "Apprenez aux horaires qui vous conviennent — matin, soir ou week-end, entièrement en ligne.",
+    "improveDesc": "Améliorez votre confiance grâce à des conversations réelles et des exercices guidés d’expression orale.",
+    "prepareDesc": "Préparez-vous efficacement aux examens, aux entretiens et à la communication professionnelle avec un accompagnement expert.",
+    "chooseDesc": "Choisissez entre des cours particuliers en tête-à-tête ou des cours en petits groupes pour une meilleure interaction.",
+    "everything": "Tout ce dont vous avez besoin pour parler anglais avec assurance — structuré, flexible et orienté vers les résultats."
   },
   "pricing": {
     "title": "Maîtrise de l’anglais à prix abordable",
-    "hourly": "2,50 $ / 1400 FCFA par heure"
+    "hourly": "2,50 $ / 1400 FCFA par heure",
+    "qualityEnglish": "Un apprentissage de l’anglais de qualité doit être accessible à tous. Nos tarifs sont conçus pour s’adapter confortablement à votre budget tout en offrant de vrais résultats.",
+    "affordable": "Abordable et adapté aux étudiants",
+    "ourLesson": "Nos cours sont pensés pour les étudiants et les professionnels. Vous bénéficiez d’un accompagnement de qualité sans pression financière.",
+    "payOnly": "Payez uniquement pour ce dont vous avez besoin",
+    "chooseLearn": "Choisissez un rythme d’apprentissage adapté à votre disponibilité. Que vous préfériez des cours intensifs ou une progression régulière, nous nous adaptons à vous.",
+    "transparent": "Des tarifs transparents et honnêtes",
+    "noHiding": "Aucun frais caché, aucun forfait compliqué. Tout est expliqué clairement avant de commencer votre apprentissage.",
+    "whatIncluded": "Ce qui est inclus dans votre expérience d’apprentissage",
+    "personalized": "Plans de cours personnalisés",
+    "experienced": "Formateurs d’anglais expérimentés",
+    "realLife": "Pratique de l’anglais en situations réelles",
+    "flexible": "Horaires de cours flexibles",
+    "feedback": "Suivi continu et retour personnalisé sur vos progrès",
+    "support": "Accompagnement au-delà des heures de cours",
+    "readyStart": "Prêt à commencer à apprendre ? Discutons d’un programme adapté à vos objectifs et à votre budget.",
+    "contactUs": "Discuter avec nous sur WhatsApp"
   },
   "contact": {
     "title": "Commencez aujourd’hui",
     "submit": "Contacter via WhatsApp"
+  },
+  "about": {
+    "title": "À propos de FluentForge",
+    "vision": {
+      "title": "Notre vision",
+      "text": "Chez FluentForge, notre vision est simple : rendre l’apprentissage de l’anglais accessible, pratique et axé sur la confiance, quels que soient l’origine ou le lieu."
+    },
+    "story": {
+      "title": "Pourquoi FluentForge a été créé",
+      "text": "FluentForge a été créé pour résoudre un problème courant : de nombreux apprenants étudient l’anglais pendant des années mais ont toujours du mal à parler avec assurance. Nous avons voulu une meilleure approche, centrée sur la communication réelle, la patience et l’accompagnement personnalisé."
+    },
+    "difference": {
+      "title": "Ce qui nous distingue",
+      "text": "Nous nous adaptons au niveau, au rythme et aux outils technologiques préférés de chaque étudiant. Nos cours sont pratiques, flexibles et conçus pour aider les apprenants à parler anglais naturellement, et pas seulement à réussir des examens."
+    }
+  },
+  "howItWorks": {
+    "title": "Comment fonctionne FluentForge",
+    "subtitle": "Nous rendons l’apprentissage de l’anglais simple, flexible et structuré — sans systèmes compliqués ni pression inutile.",
+
+    "tech": {
+      "title": "Un apprentissage simple — avec la technologie de votre choix",
+      "intro1": "Tous nos cours se déroulent en ligne via des plateformes simples et faciles à utiliser. Vous n’avez pas besoin de compétences techniques avancées ni de matériel coûteux pour commencer.",
+      "intro2": "Selon vos préférences et la qualité de votre connexion internet, les cours peuvent se dérouler via :",
+      "platforms": [
+        "Zoom",
+        "Google Meet",
+        "Appels vocaux ou vidéo WhatsApp",
+        "Toute autre plateforme en ligne avec laquelle vous êtes à l’aise"
+      ],
+      "closing": "Il vous suffit d’un smartphone, d’une tablette ou d’un ordinateur avec une connexion internet. Nous nous adaptons à ce qui vous convient le mieux."
+    },
+
+    "path": {
+      "title": "Votre parcours d’apprentissage de l’anglais",
+      "levels": {
+        "a1": {
+          "title": "Débutant — A1",
+          "text": "Apprenez le vocabulaire de base, des phrases simples, les salutations et les expressions courantes. Idéal pour les débutants."
+        },
+        "a2": {
+          "title": "Élémentaire — A2",
+          "text": "Construisez des conversations simples, comprenez des phrases courantes et parlez de sujets familiers comme le travail, la famille et la vie quotidienne."
+        },
+        "b1": {
+          "title": "Intermédiaire — B1",
+          "text": "Communiquez avec assurance dans la plupart des situations courantes, exprimez vos opinions et comprenez l’essentiel d’un anglais clair."
+        },
+        "b2": {
+          "title": "Intermédiaire avancé — B2",
+          "text": "Parlez avec fluidité et moins d’erreurs, comprenez des textes complexes et interagissez naturellement avec des locuteurs natifs."
+        },
+        "c1": {
+          "title": "Avancé — C1",
+          "text": "Maîtrisez un vocabulaire avancé, la communication professionnelle et les nuances de la langue pour les contextes académiques, professionnels ou internationaux."
+        }
+      },
+      "closing": "Chaque étudiant progresse à son propre rythme. Nous évaluons votre niveau actuel et vous accompagnons étape par étape jusqu’à l’atteinte de vos objectifs en anglais."
+    }
+  },
+  "testimonials": {
+    "title": "Ce que disent nos étudiants",
+    "items": [
+      {
+        "name": "Blanche",
+        "text": "FluentForge a complètement changé ma façon de parler anglais. Les cours étaient simples, pratiques et axés sur des conversations réelles. J’ai gagné en confiance en seulement quelques semaines."
+      },
+      {
+        "name": "Stephanei",
+        "text": "J’avais déjà essayé d’apprendre l’anglais auparavant, mais cette expérience était différente. Le formateur était patient, encourageant et adaptait toujours les cours à mon niveau. Je me sens enfin à l’aise pour parler."
+      },
+      {
+        "name": "Ivy M.",
+        "text": "Ce que j’ai le plus aimé chez FluentForge, c’est la flexibilité. J’ai pu apprendre à mon rythme, sans pression. Les cours m’ont aidée à améliorer ma prononciation et ma fluidité."
+      }
+    ]
+  },
+   "footer": {
+    "rights": "Tous droits réservés.",
+    "tagline": "L’apprentissage de l’anglais en ligne, simple et accessible.",
+    "contact": "Nous contacter",
+    "contactMethods": "WhatsApp · Email · Cours en ligne",
+    "location": "Au service des apprenants du monde entier"
   }
 }

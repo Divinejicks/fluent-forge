@@ -7,28 +7,23 @@ export default function ServicesSection() {
   const services = [
     {
       title: t("services.items.0"),
-      description:
-        "Customized lessons designed around your level, goals, and learning pace to help you progress faster.",
+      description: t("services.customeDesc"),
     },
     {
       title: t("services.items.1"),
-      description:
-        "Learn at times that fit your schedule — mornings, evenings, or weekends, all online.",
+      description: t("services.learnDesc"),
     },
     {
       title: t("services.items.2"),
-      description:
-        "Improve your confidence through real-life conversations and guided speaking practice.",
+      description: t("services.improveDesc"),
     },
     {
       title: t("services.items.3"),
-      description:
-        "Prepare effectively for exams, interviews, or professional communication with expert guidance.",
+      description: t("services.prepareDesc")
     },
     {
       title: t("services.items.4"),
-      description:
-        "Choose between private one-on-one sessions or small group classes for better interaction.",
+      description: t("services.chooseDesc")
     },
   ];
 
@@ -41,8 +36,7 @@ export default function ServicesSection() {
             {t("services.title")}
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-gray-600">
-            Everything you need to speak English confidently — structured,
-            flexible, and results-driven.
+            {t("services.everything")}
           </p>
         </div>
 

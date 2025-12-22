@@ -17,14 +17,119 @@
       "Conversational practice",
       "Exam preparation",
       "One-on-one & small groups"
-    ]
+    ],
+    "customeDesc": "Customized lessons designed around your level, goals, and learning pace to help you progress faster.",
+    "learnDesc": "Learn at times that fit your schedule — mornings, evenings, or weekends, all online.",
+    "improveDesc": "Improve your confidence through real-life conversations and guided speaking practice.",
+    "prepareDesc": "Prepare effectively for exams, interviews, or professional communication with expert guidance.",
+    "chooseDesc": "Choose between private one-on-one sessions or small group classes for better interaction.",
+    "everything": "Everything you need to speak English confidently — structured, flexible, and results-driven."
   },
   "pricing": {
     "title": "Affordable English Mastery",
-    "hourly": "$2.50 / 1400 FCFA per hour"
+    "hourly": "$2.50 / 1400 FCFA per hour",
+    "qualityEnglish": "Quality English learning should be accessible to everyone. Our pricing is designed to fit comfortably into your budget while delivering real results.",
+    "affordable": "Affordable & Student-Friendly",
+    "ourLesson": "Our lessons are priced with students and working individuals in mind. You get professional guidance without financial pressure.",
+    "payOnly": "Pay Only for What You Need",
+    "chooseLearn": "Choose a learning pace that matches your availability. Whether you want intensive sessions or steady progress, we adapt to you.",
+    "transparent": "Transparent & Honest Pricing",
+    "noHiding": "No hidden fees, no complicated packages. Everything is explained clearly before you start learning.",
+    "whatIncluded": "What’s Included in Your Learning Experience",
+    "personalized": "Personalized lesson plans",
+    "experienced": "Experienced English instructors",
+    "realLife": "Real-life speaking practice",
+    "flexible": "Flexible lesson scheduling",
+    "feedback": "Continuous feedback & progress tracking",
+    "support": "Support beyond lesson hours",
+    "readyStart": "Ready to start learning? Let’s discuss a plan that fits your goals and your budget.",
+    "contactUs": "Talk to Us on WhatsApp"
   },
   "contact": {
     "title": "Get Started Today",
     "submit": "Contact via WhatsApp"
+  },
+  "about": {
+    "title": "About FluentForge",
+    "vision": {
+      "title": "Our Vision",
+      "text": "At FluentForge, our vision is simple — to make English learning accessible, practical, and confidence-building for everyone, regardless of background or location."
+    },
+    "story": {
+      "title": "Why FluentForge Was Created",
+      "text": "FluentForge was created to solve a common problem: many learners study English for years but still struggle to speak confidently. We wanted a better way — focused on real communication, patience, and personalized support."
+    },
+    "difference": {
+      "title": "What Sets Us Apart",
+      "text": "We adapt to each student’s level, pace, and preferred technology. Our lessons are practical, flexible, and designed to help students speak English naturally — not just pass exams."
+    }
+  },
+  "howItWorks": {
+    "title": "How FluentForge Works",
+    "subtitle": "We make learning English simple, flexible, and structured — no complicated systems, no unnecessary pressure.",
+
+    "tech": {
+      "title": "Learning Made Easy — Your Preferred Technology",
+      "intro1": "All our classes are held online using platforms that are familiar and easy to use. You don’t need advanced technical skills or expensive equipment to start learning.",
+      "intro2": "Depending on your preference and internet availability, lessons can be conducted through:",
+      "platforms": [
+        "Zoom",
+        "Google Meet",
+        "WhatsApp voice or video calls",
+        "Any other suitable online platform you’re comfortable with"
+      ],
+      "closing": "All you need is a smartphone, tablet, or computer with an internet connection. We adapt to what works best for you."
+    },
+
+    "path": {
+      "title": "Your English Learning Path",
+      "levels": {
+        "a1": {
+          "title": "Beginner — A1",
+          "text": "Learn basic vocabulary, simple sentences, greetings, and everyday expressions. Perfect for students starting from scratch."
+        },
+        "a2": {
+          "title": "Elementary — A2",
+          "text": "Build simple conversations, understand common phrases, and talk about familiar topics such as work, family, and daily routines."
+        },
+        "b1": {
+          "title": "Intermediate — B1",
+          "text": "Communicate confidently in most everyday situations, express opinions, and understand the main points of clear standard English."
+        },
+        "b2": {
+          "title": "Upper Intermediate — B2",
+          "text": "Speak fluently with fewer mistakes, understand complex texts, and interact naturally with native speakers."
+        },
+        "c1": {
+          "title": "Advanced — C1",
+          "text": "Master advanced vocabulary, professional communication, and nuanced language use for academic, work, or international settings."
+        }
+      },
+      "closing": "Every student progresses at their own pace. We assess your current level and guide you step by step until you reach your personal English goals."
+    }
+  },
+  "testimonials": {
+    "title": "What Our Students Say",
+    "items": [
+      {
+        "name": "Blanche",
+        "text": "FluentForge completely changed the way I speak English. The lessons were simple, practical, and focused on real conversations. I gained confidence in just a few weeks."
+      },
+      {
+        "name": "Stephanei",
+        "text": "I had tried learning English before, but this was different. The tutor was patient, supportive, and always adapted the lessons to my level. I finally feel comfortable speaking."
+      },
+      {
+        "name": "Ivy M.",
+        "text": "What I loved most about FluentForge is the flexibility. I could learn at my own pace without pressure. The classes helped me improve my pronunciation and fluency."
+      }
+    ]
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Online English learning made simple and accessible.",
+    "contact": "Contact us",
+    "contactMethods": "WhatsApp · Email · Online Classes",
+    "location": "Serving students worldwide"
   }
 }

@@ -1,11 +1,15 @@
+import { useTranslation } from "react-i18next";
+
 export default function AboutSection() {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 bg-white">
       <div className="max-w-5xl mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-bold text-dark">
-            About FluentForge
+            {t("about.title")}
           </h2>
         </div>
 
@@ -13,38 +17,25 @@ export default function AboutSection() {
           {/* Vision */}
           <div>
             <h3 className="text-lg font-semibold text-primary mb-2">
-              Our Vision
+              {t("about.vision.title")}
             </h3>
-            <p>
-              At FluentForge, our vision is simple — to make English learning
-              accessible, practical, and confidence-building for everyone,
-              regardless of background or location.
-            </p>
+            <p>{t("about.vision.text")}</p>
           </div>
 
           {/* Story */}
           <div>
             <h3 className="text-lg font-semibold text-primary mb-2">
-              Why FluentForge Was Created
+              {t("about.story.title")}
             </h3>
-            <p>
-              FluentForge was created to solve a common problem: many learners
-              study English for years but still struggle to speak confidently.
-              We wanted a better way — focused on real communication, patience,
-              and personalized support.
-            </p>
+            <p>{t("about.story.text")}</p>
           </div>
 
           {/* What Sets Us Apart */}
           <div>
             <h3 className="text-lg font-semibold text-primary mb-2">
-              What Sets Us Apart
+              {t("about.difference.title")}
             </h3>
-            <p>
-              We adapt to each student’s level, pace, and preferred technology.
-              Our lessons are practical, flexible, and designed to help students
-              speak English naturally — not just pass exams.
-            </p>
+            <p>{t("about.difference.text")}</p>
           </div>
         </div>
       </div>

@@ -12,9 +12,7 @@ export default function PricingSection() {
             {t("pricing.title")}
           </h2>
           <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-            Quality English learning should be accessible to everyone. Our
-            pricing is designed to fit comfortably into your budget while
-            delivering real results.
+            {t("pricing.qualityEnglish")}
           </p>
         </div>
 
@@ -24,11 +22,10 @@ export default function PricingSection() {
             <span className="text-primary font-bold text-xl">01</span>
             <div>
               <h3 className="text-lg font-semibold text-dark mb-1">
-                Affordable & Student-Friendly
+                {t("pricing.affordable")}
               </h3>
               <p className="text-gray-600 leading-relaxed">
-                Our lessons are priced with students and working individuals in
-                mind. You get professional guidance without financial pressure.
+                {t("pricing.ourLesson")}
               </p>
             </div>
           </div>
@@ -37,11 +34,10 @@ export default function PricingSection() {
             <span className="text-primary font-bold text-xl">02</span>
             <div>
               <h3 className="text-lg font-semibold text-dark mb-1">
-                Pay Only for What You Need
+                {t("pricing.payOnly")}
               </h3>
               <p className="text-gray-600 leading-relaxed">
-                Choose a learning pace that matches your availability. Whether
-                you want intensive sessions or steady progress, we adapt to you.
+                {t("pricing.chooseLearn")}
               </p>
             </div>
           </div>
@@ -50,11 +46,10 @@ export default function PricingSection() {
             <span className="text-primary font-bold text-xl">03</span>
             <div>
               <h3 className="text-lg font-semibold text-dark mb-1">
-                Transparent & Honest Pricing
+                {t("pricing.transparent")}
               </h3>
               <p className="text-gray-600 leading-relaxed">
-                No hidden fees, no complicated packages. Everything is explained
-                clearly before you start learning.
+                {t("pricing.noHiding")}
               </p>
             </div>
           </div>
@@ -63,30 +58,29 @@ export default function PricingSection() {
         {/* Included Benefits */}
         <div className="mt-16 border-t pt-10">
           <h3 className="text-xl font-semibold text-dark mb-6 text-center">
-            What’s Included in Your Learning Experience
+            {t("pricing.whatIncluded")}
           </h3>
 
           <div className="grid sm:grid-cols-2 gap-y-4 gap-x-10 max-w-3xl mx-auto text-gray-700">
-            <p>✔ Personalized lesson plans</p>
-            <p>✔ Experienced English instructors</p>
-            <p>✔ Real-life speaking practice</p>
-            <p>✔ Flexible lesson scheduling</p>
-            <p>✔ Continuous feedback & progress tracking</p>
-            <p>✔ Support beyond lesson hours</p>
+            <p>✔ {t("pricing.personalized")}</p>
+            <p>✔ {t("pricing.experienced")}</p>
+            <p>✔ {t("pricing.realLife")}</p>
+            <p>✔ {t("pricing.flexible")}</p>
+            <p>✔ {t("pricing.feedback")}</p>
+            <p>✔ {t("pricing.support")}</p>
           </div>
         </div>
 
         {/* CTA */}
         <div className="mt-14 text-center">
           <p className="text-gray-600 mb-5">
-            Ready to start learning? Let’s discuss a plan that fits your goals
-            and your budget.
+            {t("pricing.readyStart")}
           </p>
           <a
             href="/contact"
             className="inline-block bg-primary text-white px-10 py-3 rounded-lg font-semibold hover:bg-primary/90 transition"
           >
-            Talk to Us on WhatsApp
+            {t("pricing.contactUs")}
           </a>
         </div>
       </div>
