@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 export default function Footer() {
@@ -7,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="bg-dark text-white">
       <div className="max-w-7xl mx-auto px-6 py-10">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-10 text-center md:text-left">
           {/* Brand */}
           <div>
             <h3 className="text-xl font-semibold">FluentForge</h3>
@@ -16,9 +17,24 @@ export default function Footer() {
             </p>
           </div>
 
+          {/* Navigation */}
+          <div>
+            <p className="font-semibold mb-2">
+              {t("nav.home")}
+            </p>
+            <div className="flex flex-col gap-2 text-sm text-white/70">
+              <Link to="/" className="hover:text-white transition">
+                {t("nav.home")}
+              </Link>
+              <Link to="/contact" className="hover:text-white transition">
+                {t("nav.contact")}
+              </Link>
+            </div>
+          </div>
+
           {/* Contact */}
           <div>
-            <p className="font-semibold mb-1">
+            <p className="font-semibold mb-2">
               {t("footer.contact")}
             </p>
             <p className="text-sm text-white/70">
@@ -28,7 +44,13 @@ export default function Footer() {
               {t("footer.location")}
             </p>
             <p className="text-sm text-white/70 mt-1">
-              Email: fluentforge.io@gmail.com
+              Email:{" "}
+              <a
+                href="mailto:fluentforge.io@gmail.com"
+                className="hover:text-white transition"
+              >
+                fluentforge.io@gmail.com
+              </a>
             </p>
           </div>
         </div>

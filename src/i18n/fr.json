@@ -47,7 +47,11 @@
   },
   "contact": {
     "title": "Commencez aujourd’hui",
-    "submit": "Contacter via WhatsApp"
+    "submit": "Contacter via WhatsApp",
+    "fullname": "Nom complet",
+    "phone": "Numéro de téléphone",
+    "email": "Adresse e-mail",
+    "purpose": "Objet du contact"
   },
   "about": {
     "title": "À propos de FluentForge",
@@ -67,7 +71,6 @@
   "howItWorks": {
     "title": "Comment fonctionne FluentForge",
     "subtitle": "Nous rendons l’apprentissage de l’anglais simple, flexible et structuré — sans systèmes compliqués ni pression inutile.",
-
     "tech": {
       "title": "Un apprentissage simple — avec la technologie de votre choix",
       "intro1": "Tous nos cours se déroulent en ligne via des plateformes simples et faciles à utiliser. Vous n’avez pas besoin de compétences techniques avancées ni de matériel coûteux pour commencer.",
@@ -80,7 +83,6 @@
       ],
       "closing": "Il vous suffit d’un smartphone, d’une tablette ou d’un ordinateur avec une connexion internet. Nous nous adaptons à ce qui vous convient le mieux."
     },
-
     "path": {
       "title": "Votre parcours d’apprentissage de l’anglais",
       "levels": {
@@ -125,7 +127,7 @@
       }
     ]
   },
-   "footer": {
+  "footer": {
     "rights": "Tous droits réservés.",
     "tagline": "L’apprentissage de l’anglais en ligne, simple et accessible.",
     "contact": "Nous contacter",

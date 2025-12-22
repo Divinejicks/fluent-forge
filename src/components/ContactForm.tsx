@@ -23,13 +23,13 @@ Purpose: ${form.purpose}
 
   return (
     <div className="max-w-lg mx-auto bg-white p-6 rounded shadow">
-      <input className="input" placeholder="Full Name"
+      <input className="input" placeholder={t("contact.fullname")}
         onChange={(e) => setForm({ ...form, fullname: e.target.value })} />
-      <input className="input" placeholder="Phone Number"
+      <input className="input" placeholder={t("contact.phone")}
         onChange={(e) => setForm({ ...form, phone: e.target.value })} />
-      <input className="input" placeholder="Email"
+      <input className="input" placeholder={t("contact.email")}
         onChange={(e) => setForm({ ...form, email: e.target.value })} />
-      <textarea className="input" placeholder="Purpose"
+      <textarea className="input" placeholder={t("contact.purpose")}
         onChange={(e) => setForm({ ...form, purpose: e.target.value })} />
       <button
         onClick={handleSubmit}

@@ -47,7 +47,11 @@
   },
   "contact": {
     "title": "Get Started Today",
-    "submit": "Contact via WhatsApp"
+    "submit": "Contact via WhatsApp",
+    "fullname": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "purpose": "Purpose of Contact"
   },
   "about": {
     "title": "About FluentForge",
